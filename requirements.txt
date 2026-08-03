@@ -1,0 +1,8 @@
+# Core AI packages
+chromadb>=1.0.15
+ollama>=0.5.1
+
+# Development tools
+pytest>=8.3.0
+black>=24.10.0
+isort>=5.13.2
